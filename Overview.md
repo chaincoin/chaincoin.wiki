@@ -1,7 +1,6 @@
 ## Our Vision
-_[French version here](https://github.com/chaincoin/chaincoin/wiki/Sommaire)_
-http://www.youtube.com/watch?v=uOMycJzoAEc
-ChainCoin - The future of money
+http://www.youtube.com/watch?v=uOMycJzoAEc  
+ChainCoin - The future of money  
 
 ### No more middleman
 Even though the blockchain network is decentralized, many of the services that allow its use in the real world are still centralized. This takes away a fundamental aspect of why we use blockchain networks. With Project X-Chain we aim to create truly decentralized ecosystem by “chaining” multiple blockchains together and providing a decentralized in-wallet exchange. Using this technology a library of applications can be developed to further enhance and assist the Chaincoin community.
