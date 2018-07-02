@@ -1,4 +1,3 @@
-_[Version Française](https://github.com/chaincoin/chaincoin/wiki/Accueil)_
 ## Chaincoin | Welcome to the Future
 Welcome to the **Chaincoin Wiki**, where you can learn all about Chaincoin!   
 
