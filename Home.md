@@ -13,6 +13,6 @@ Chaincoin (established in 2014) is a [digital currency](https://en.wikipedia.org
 - [Frequently Asked Questions](https://github.com/chaincoin/chaincoin/wiki/Frequently-Asked-Questions-(FAQ))
 ## Community
 - [Discord](https://discord.gg/NabdcJ7)
-- [Telegram]( )
+- [Telegram](https://t.me/WorldOfChainCoin)
 - [Twitter](https://twitter.com/chaincointeam)
 - [Bitcoin Talk](https://bitcointalk.org/index.php?topic=422149.0)
