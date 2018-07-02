@@ -9,7 +9,7 @@ English
 
 
 ***
-Française
+Français
 * [Accueil](https://github.com/chaincoin/chaincoin/wiki/Accueil)
 * [Sommaire](https://github.com/chaincoin/chaincoin/wiki/Sommaire)
 * [Spécifications Techniques](https://github.com/chaincoin/chaincoin/wiki/Sp%C3%A9cifications-Techniques)
