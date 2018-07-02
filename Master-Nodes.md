@@ -1,4 +1,3 @@
-_[French version here](https://github.com/chaincoin/chaincoin/wiki/Master-Nodes-FR)_
 ### Node vs. _Master_ Node
 Every Chaincoin wallet on the network is called a “[node](https://bitcoin.org/en/full-node#what-is-a-full-node)”. These nodes relay transaction information between each other, which is what makes Chaincoin transactions so speedy! A master node has additional responsibilities, such as performing the [anonymization](https://www.google.com/search?q=anonymization&oq=anonymization) of coins which is known as “[mixing](https://bitcointalk.org/index.php?topic=1512124.0)”. These “mixed” coins become completely anonymous, and allow Chaincoin transactions to be conducted in complete privacy.
 
