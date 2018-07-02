@@ -1,4 +1,3 @@
-_[French version here](https://github.com/chaincoin/chaincoin/wiki/Sp%C3%A9cifications-Techniques)_
 ## Coin Specifications
 * No pre-mine
 * CPU/GPU mining
@@ -11,6 +10,6 @@ _[French version here](https://github.com/chaincoin/chaincoin/wiki/Sp%C3%A9cific
 * P2P Port 11994
 
 ## Block Explorers
-http://104.238.153.140:3001 (or http://chaincoin.info)   
+http://104.238.153.140:3001   
 https://minkiz.co/acme/chc   
 https://explorer.chaincoin.org (experimental!)
