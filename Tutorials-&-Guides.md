@@ -1,4 +1,3 @@
-_[French version here](https://github.com/chaincoin/chaincoin/wiki/Guides-&-Tutoriaux)_
 ## Tutorials and Guides
 [HOW TO SET UP YOUR CHC WALLET & HOW TO BUY YOUR FIRST CHC (PDF)](https://www.chaincoin.org/chaincoin-tutorials/)   
 
