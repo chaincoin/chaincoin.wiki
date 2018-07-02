@@ -1,5 +1,6 @@
 ## Notre vision
-[![Chaincoin sur YouTube](https://toaster.chaincoin.org/img/wiki/youtube.png)](http://www.youtube.com/watch?v=uOMycJzoAEc "ChainCoin - La monnaie du futur")
+http://www.youtube.com/watch?v=uOMycJzoAEc  
+ChainCoin - La monnaie du futur
 
 ### Plus d'intermédiaire.
 Même si le réseau blockchain est décentralisé, beaucoup de services qui permettent son usage dans le monde réel sont encore centralisés. Cela lui fait perdre l'aspect fondamental du pourquoi le réseau blockchain est utilisé. Avec le Projet X-Chain, nous avons pour ambition de créer un écosystème réellement décentralisé en "enchaînant" plusieurs blockchain, ainsi qu'en fournissant un Exchange décentralisé intégré au porte-monnaie. L'usage de cette technologie permet la création de plusieurs applications qui auraient pour but d'améliorer et d'assister la communauté Chaincoin.
