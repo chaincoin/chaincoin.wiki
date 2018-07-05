@@ -1,4 +1,6 @@
 ## Tutorials and Guides
+[CHAINCOIN 16.1 UPDATE (QUICK TUTORIAL) (Website)](https://steemit.com/chaincoin/@fredyendesigns/chaincoin-16-1-update-quick-tutorial)   
+
 [HOW TO SET UP YOUR CHC WALLET & HOW TO BUY YOUR FIRST CHC (PDF)](https://www.chaincoin.org/chaincoin-tutorials/)   
 
 [Setting up a Chaincoin Masternode (PDF)](https://toaster.chaincoin.org/docs/Setting%20up%20a%20Chaincoin%20Masternode%20-%20draft%20v.04.pdf)  
